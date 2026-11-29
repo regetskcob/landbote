@@ -1,6 +1,7 @@
 /// Über Landbote: lockup, version, sender, source, licenses, shortcuts.
 library;
 
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:horizont/horizont.dart';
