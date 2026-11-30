@@ -1,7 +1,7 @@
 /// Small building blocks of the settings pages.
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:horizont/horizont.dart';
 
 import '../../l10n/strings.dart';
