@@ -20,6 +20,8 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   flutter_riverpod: ^3.5.0
+  material_ui: ^1.11.1
+  cupertino_ui: ^1.1.7
   drift: ^2.35.4
   drift_flutter: ^0.3.1
   path_provider: ^2.1.6
@@ -46,7 +48,7 @@ dependencies:
   horizont:
     git:
       url: https://github.com/regetskcob/horizont.git
-      ref: v0.16.0
+      ref: v0.27.0
       path: flutter
   flutter_localizations:
     sdk: flutter

@@ -34,7 +34,7 @@ final httpClientProvider = Provider<http.Client>((ref) {
 
 /// The repository.
 final repositoryProvider = Provider<FeedRepository>(
-  (ref) => FeedRepository(ref.watch(databaseProvider), Fetcher(ref.watch(httpClientProvider))),
+  (ref) => FeedRepository(ref.watch(databaseProvider), Fetcher(ref.watch(httpClientProvider)), clock: ref.watch(clockProvider)),
 );
 
 /// Articles of a scope; honours the "unread only" setting except in Gemerkt.

@@ -4,8 +4,7 @@
 library;
 
 import 'package:flutter/gestures.dart';
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:horizont/horizont.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html;

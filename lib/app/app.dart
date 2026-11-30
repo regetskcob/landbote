@@ -1,9 +1,7 @@
 /// The app: Horizont's theme for Landbote in light and dark, the shell.
 library;
 
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:horizont/horizont.dart';
 
@@ -29,7 +27,6 @@ class LandboteApp extends ConsumerWidget {
       themeAnimationStyle: AnimationStyle.noAnimation,
       locale: const Locale('de'),
       supportedLocales: const [Locale('de')],
-      // ignore: deprecated_member_use
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       home: const Shell(),
     );

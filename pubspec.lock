@@ -178,13 +178,13 @@ packages:
     source: hosted
     version: "1.0.2"
   cupertino_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: cupertino_ui
-      sha256: "369e39a1c5c030a6212589c3da1809920b1c2cfade7b02aade7695bfa4b88c3a"
+      sha256: c3eaf7f5bdfee36deb0b14a4cbf7602f1b6b8d8b8576b81f38fc08c25881c94c
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.6"
+    version: "1.1.7"
   dart_style:
     dependency: transitive
     description:
@@ -505,11 +505,11 @@ packages:
     dependency: "direct main"
     description:
       path: flutter
-      ref: "v0.16.0"
-      resolved-ref: "500fa6675af925f5a2eb9e9475ee2e66feec5383"
+      ref: "v0.27.0"
+      resolved-ref: a734b9f1b24d8d97fe9fbad4d673f91401611f99
       url: "https://github.com/regetskcob/horizont.git"
     source: git
-    version: "0.16.0"
+    version: "0.27.0"
   html:
     dependency: "direct main"
     description:
@@ -687,13 +687,13 @@ packages:
     source: hosted
     version: "0.13.0"
   material_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: material_ui
-      sha256: "474c135fd46b56ff1d35ca982155e8863d28fbc6464d1192acf4ee53a738680e"
+      sha256: a6b19012df437a356cbc01f8ea22a105e07194c47c9a6009da0032a0ce35c4ab
       url: "https://pub.dev"
     source: hosted
-    version: "1.11.0"
+    version: "1.11.1"
   meta:
     dependency: transitive
     description:
